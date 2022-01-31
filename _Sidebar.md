@@ -1,6 +1,7 @@
 ## Contents
+[Home](https://github.com/firewolf8385/CustomItemAPI/wiki)
 
-* [Home](https://github.com/firewolf8385/CustomItemAPI/wiki)
+### Usage
 * Setup
 * Basic Usage
 
