@@ -11,6 +11,7 @@
 * Creating Your First Item
 * Item Attributes
 * Events
+* Custom Blocks
 
 ### Extra Utilities
 * ChatUtils
