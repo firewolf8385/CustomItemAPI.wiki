@@ -7,7 +7,7 @@
 * Configuration
 
 ### Using the API
-* Addons
+* [Addons](https://github.com/firewolf8385/CustomItemAPI/wiki/Addons)
 * Creating Your First Item
 * Item Attributes
 * Recipes
