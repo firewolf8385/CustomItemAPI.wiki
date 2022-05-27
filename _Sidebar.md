@@ -18,5 +18,5 @@
 * [ChatUtils](https://github.com/firewolf8385/CustomItemAPI/wiki/ChatUtils)
 * CustomGUI
 * [EnchantmentUtils](https://github.com/firewolf8385/CustomItemAPI/wiki/EnchantmentUtils)
-* ItemBuilder
+* [ItemBuilder](https://github.com/firewolf8385/CustomItemAPI/wiki/ItemBuilder)
 * SkullBuilder
