@@ -10,6 +10,7 @@
 * Addons
 * Creating Your First Item
 * Item Attributes
+* Recipes
 * Events
 * Custom Blocks
 
