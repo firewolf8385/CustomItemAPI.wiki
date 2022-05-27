@@ -17,6 +17,6 @@
 ### Extra Utilities
 * ChatUtils
 * CustomGUI
-* EnchantmentUtils
+* [EnchantmentUtils](https://github.com/firewolf8385/CustomItemAPI/wiki/EnchantmentUtils)
 * ItemBuilder
 * SkullBuilder
