@@ -10,7 +10,7 @@
 * [Addons](https://github.com/firewolf8385/CustomItemAPI/wiki/Addons)
 * Creating Your First Item
 * Item Attributes
-* Recipes
+* [Recipes](https://github.com/firewolf8385/CustomItemAPI/wiki/Recipes)
 * Events
 * Custom Blocks
 
