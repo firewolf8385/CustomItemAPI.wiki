@@ -19,4 +19,5 @@
 * CustomGUI
 * [EnchantmentUtils](https://github.com/firewolf8385/CustomItemAPI/wiki/EnchantmentUtils)
 * [ItemBuilder](https://github.com/firewolf8385/CustomItemAPI/wiki/ItemBuilder)
+* ItemUtils
 * SkullBuilder
