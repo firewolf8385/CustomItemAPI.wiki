@@ -16,5 +16,6 @@
 ### Extra Utilities
 * ChatUtils
 * CustomGUI
+* EnchantmentUtils
 * ItemBuilder
 * SkullBuilder
