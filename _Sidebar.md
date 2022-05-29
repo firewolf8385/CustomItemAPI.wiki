@@ -12,6 +12,8 @@
 * Item Attributes
 * [Recipes](https://github.com/firewolf8385/CustomItemAPI/wiki/Recipes)
 * Events
+* Durability
+* Abilities
 * Custom Blocks
 
 ### Extra Utilities
