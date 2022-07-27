@@ -5,6 +5,7 @@
 * Commands and Permissions
 * Basic Usage
 * Configuration
+* Addons
 
 ### Using the API
 * [Addons](https://github.com/firewolf8385/CustomItemAPI/wiki/Addons)
