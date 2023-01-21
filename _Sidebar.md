@@ -6,6 +6,7 @@
 * Basic Usage
 * Configuration
 * Addons
+* Plugins That Work With CustomItemAPI
 
 ### Using the API
 * [Addons](https://github.com/firewolf8385/CustomItemAPI/wiki/Addons)
